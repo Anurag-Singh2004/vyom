@@ -14,3 +14,5 @@ CHUNK_SIZE_WORDS = 200
 
 # Each chunk repeats this many words from the end of the previous chunk
 CHUNK_OVERLAP_WORDS = 40
+# Where the chunk embeddings are saved
+EMBEDDINGS_FILE = PROJECT_FOLDER / "data" / "embeddings.npy"
