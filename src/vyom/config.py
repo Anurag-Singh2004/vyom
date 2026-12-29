@@ -16,3 +16,6 @@ CHUNK_SIZE_WORDS = 200
 CHUNK_OVERLAP_WORDS = 40
 # Where the chunk embeddings are saved
 EMBEDDINGS_FILE = PROJECT_FOLDER / "data" / "embeddings.npy"
+
+# The Groq model that writes the answers
+GROQ_MODEL = "openai/gpt-oss-120b"
