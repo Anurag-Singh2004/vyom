@@ -19,14 +19,14 @@
 {"question": "When was Shubhanshu Shukla commissioned into the Indian Air Force?", "titles": ["Shubhanshu Shukla"], "phrases": ["June 2006"]}
 {"question": "What are Rohini sounding rockets used for?", "titles": ["Rohini (rocket family)"], "phrases": ["meteorological and atmospheric study"]}
 {"question": "What launch cost per kilogram could the Next Generation Launch Vehicle offer if reusable?", "titles": ["Next Generation Launch Vehicle"], "phrases": ["$1900 per kg"]}
-{"question": "Which rocket carried the Mars Orbiter Mission into space?", "titles": ["Mars Orbiter Mission"], "phrases": ["PSLV-C25"]}
-{"question": "When did the Moon Impact Probe hit the lunar surface?", "titles": ["Moon Impact Probe"], "phrases": ["14 November 2008"]}
+{"question": "Which rocket carried the Mars Orbiter Mission into space?", "titles": ["Mars Orbiter Mission"], "phrases": ["PSLV-C25", "rocket C25"]}
+{"question": "When did the Moon Impact Probe hit the lunar surface?", "titles": ["Moon Impact Probe", "Chandrayaan-1"], "phrases": ["14 November 2008"]}
 {"question": "Who was the ISRO chairman when Chandrayaan-3 landed?", "titles": ["Chandrayaan-3", "ISRO"], "phrases": ["Somanath"]}
 {"question": "In which Indian state is the Sriharikota launch centre?", "titles": ["Satish Dhawan Space Centre"], "phrases": ["Andhra Pradesh"]}
 {"question": "Which chemical is used as the oxidiser in the Vikas engine?", "titles": ["Vikas (rocket engine)"], "phrases": ["nitrogen tetroxide"]}
-{"question": "Which launch vehicle uses the CE-20 engine?", "titles": ["CE-20"], "phrases": ["LVM3"]}
+{"question": "Which launch vehicle uses the CE-20 engine?", "titles": ["CE-20", "LVM3"], "phrases": ["LVM3"]}
 {"question": "How much payload can the SSLV put into low Earth orbit?", "titles": ["Small Satellite Launch Vehicle"], "phrases": ["500 kg"]}
-{"question": "Which company handles the commercial business of ISRO?", "titles": ["Antrix Corporation"], "phrases": ["commercial arm"]}
+{"question": "Which company handles the commercial business of ISRO?", "titles": ["Antrix Corporation"], "phrases": ["commercial arm", "commercial and marketing arm"]}
 {"question": "What was the name of the first private rocket launched by Skyroot Aerospace?", "titles": ["Skyroot Aerospace"], "phrases": ["Vikram-S"]}
 {"question": "What is the launch vehicle of AgniKul Cosmos called?", "titles": ["AgniKul Cosmos"], "phrases": ["Agnibaan"]}
 {"question": "What kind of satellites does Pixxel build?", "titles": ["Pixxel"], "phrases": ["hyperspectral"]}
