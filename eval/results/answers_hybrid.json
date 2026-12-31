@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-31",
+  "model": "openai/gpt-oss-120b",
+  "method": "hybrid",
+  "chunks_for_answer": 5,
+  "minimum_top_dense_score": 0.65,
+  "summary": {
+    "real_question_count": 41,
+    "real_label_counts": {
+      "grounded": 39,
+      "refused_answer_not_in_passages": 1,
+      "answered_not_grounded": 1
+    },
+    "unanswerable_question_count": 12,
+    "unanswerable_refused": 12
+  },
+  "real_questions": [
+    {
+      "question": "Which rocket launched Chandrayaan-3?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.793,
+      "answer": "Chandrayaan-3 was launched aboard an LVM3 M4 rocket[2]",
+      "cited": [
+        {
+          "title": "Chandrayaan-3",
+          "heading": "Mission profile"
+        }
+      ]
+    },
+    {
+      "question": "When did Chandrayaan-3 land on the Moon?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.844,
+      "answer": "Chandrayaan-3 landed on the Moon on 23 August 2023[1][4]",
+      "cited": [
+        {
+          "title": "Chandrayaan programme",
+          "heading": "Lead"
+        },
+        {
+          "title": "Chandrayaan-3",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "When was Chandrayaan-1 launched?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.81,
+      "answer": "Chandrayaan-1 was launched on 22 October 2008[1][2].",
+      "cited": [
+        {
+          "title": "Chandrayaan-1",
+          "heading": "Mission timeline"
+        },
+        {
+          "title": "Satish Dhawan Space Centre",
+          "heading": "Launch pads"
+        }
+      ]
+    },
+    {
+      "question": "When did the Mars Orbiter Mission enter Mars orbit?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.758,
+      "answer": "The Mars Orbiter Mission entered Mars orbit on 24 September 2014[1][2]",
+      "cited": [
+        {
+          "title": "ISRO",
+          "heading": "Extraterrestrial exploration"
+        },
+        {
+          "title": "Mars Orbiter Mission",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "When was India's first satellite Aryabhata launched?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.899,
+      "answer": "India’s first satellite Aryabhata was launched on 19 April 1975[1].",
+      "cited": [
+        {
+          "title": "Aryabhata (satellite)",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "Where is ISRO headquartered?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.724,
+      "answer": "ISRO is headquartered in Bengaluru, Karnataka [2].",
+      "cited": [
+        {
+          "title": "ISRO",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "Who was the first Indian to travel to space?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.779,
+      "answer": "Rakesh Sharma was the first Indian to travel to outer space[1][4].",
+      "cited": [
+        {
+          "title": "Rakesh Sharma",
+          "heading": "Lead"
+        },
+        {
+          "title": "Rakesh Sharma",
+          "heading": "Career"
+        }
+      ]
+    },
+    {
+      "question": "Which Lagrange point does Aditya-L1 orbit?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.859,
+      "answer": "Aditya-L1 is placed in a halo orbit around the Sun-Earth Lagrange point 1 (L1)[1][4]",
+      "cited": [
+        {
+          "title": "Aditya-L1",
+          "heading": "Lead"
+        },
+        {
+          "title": "ISRO",
+          "heading": "Extraterrestrial exploration"
+        }
+      ]
+    },
+    {
+      "question": "What is India's first dedicated multi-wavelength space observatory?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.81,
+      "answer": "India’s first dedicated multi-wavelength space observatory is AstroSat [1][4]",
+      "cited": [
+        {
+          "title": "AstroSat",
+          "heading": "Lead"
+        },
+        {
+          "title": "AstroSat",
+          "heading": "Overview"
+        }
+      ]
+    },
+    {
+      "question": "What does NavIC stand for?",
+      "label": "refused_answer_not_in_passages",
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.732,
+      "answer": "I could not find this in the sources.",
+      "cited": []
+    },
+    {
+      "question": "Which mission tested India's anti-satellite weapon?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.827,
+      "answer": "India’s anti-satellite weapon was tested in the Mission Shakti operation[1][3].",
+      "cited": [
+        {
+          "title": "Mission Shakti",
+          "heading": "Lead"
+        },
+        {
+          "title": "Mission Shakti",
+          "heading": "Specifications"
+        }
+      ]
+    },
+    {
+      "question": "Who is called the father of the Indian space programme?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.785,
+      "answer": "Vikram Sarabhai is often regarded as the “Father of the Indian space programme”[1][3]",
+      "cited": [
+        {
+          "title": "Vikram Sarabhai",
+          "heading": "Lead"
+        },
+        {
+          "title": "Vikram Sarabhai Space Centre",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "Where is the Satish Dhawan Space Centre located?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.814,
+      "answer": "The Satish Dhawan Space Centre is situated on Sriharikota, a barrier island on the east coast of Andhra Pradesh in Tirupati district, India[1][3]",
+      "cited": [
+        {
+          "title": "Satish Dhawan Space Centre",
+          "heading": "Lead"
+        },
+        {
+          "title": "Satish Dhawan Space Centre",
+          "heading": "Location"
+        }
+      ]
+    },
+    {
+      "question": "When was the Thumba Equatorial Rocket Launching Station established?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.845,
+      "answer": "Thumba Equatorial Rocket Launching Station was established on 21 November 1963[1][2].",
+      "cited": [
+        {
+          "title": "Thumba Equatorial Rocket Launching Station",
+          "heading": "Lead"
+        },
+        {
+          "title": "Vikram Sarabhai Space Centre",
+          "heading": "History"
+        }
+      ]
+    },
+    {
+      "question": "How many satellites did PSLV launch in its record mission?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.809,
+      "answer": "PSLV’s record mission, PSLV-C37, deployed 104 satellites in a single launch [1].",
+      "cited": [
+        {
+          "title": "Polar Satellite Launch Vehicle",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "What is XPoSat?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.74,
+      "answer": "XPoSat is an Indian Space Research Organisation-manufactured space observatory designed to study the polarisation of cosmic X-rays; it was launched on 1 January 2024 aboard a PSLV rocket and is expected to operate for at least five years[5][1]",
+      "cited": [
+        {
+          "title": "XPoSat",
+          "heading": "Lead"
+        },
+        {
+          "title": "ISRO",
+          "heading": "Planetary sciences and astronomy"
+        }
+      ]
+    },
+    {
+      "question": "Which Indian astronaut piloted Axiom Mission 4?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.812,
+      "answer": "Shubhanshu Shukla piloted Axiom Mission 4 [2][4]",
+      "cited": [
+        {
+          "title": "ISRO",
+          "heading": "Human spaceflight programme"
+        },
+        {
+          "title": "Shubhanshu Shukla",
+          "heading": "Astronaut career"
+        }
+      ]
+    },
+    {
+      "question": "Why did the Chandrayaan-2 landing fail?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.791,
+      "answer": "The Chandrayaan-2 lander crashed because a software error caused it to lose control during descent, and ISRO later identified three key technical causes: the presence of five high-thrust engines that let errors accumulate, the lander’s limited ability to turn quickly, and the very small 500 m × 500 m landing site that left little margin for error [2][4].",
+      "cited": [
+        {
+          "title": "Chandrayaan-2",
+          "heading": "Lead"
+        },
+        {
+          "title": "Chandrayaan programme",
+          "heading": "History"
+        }
+      ]
+    },
+    {
+      "question": "When was Shubhanshu Shukla commissioned into the Indian Air Force?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.792,
+      "answer": "Shubhanshu Shukla was commissioned into the Indian Air Force in June 2006[1][2].",
+      "cited": [
+        {
+          "title": "Shubhanshu Shukla",
+          "heading": "Lead"
+        },
+        {
+          "title": "Shubhanshu Shukla",
+          "heading": "Defence career"
+        }
+      ]
+    },
+    {
+      "question": "What are Rohini sounding rockets used for?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.861,
+      "answer": "Rohini sounding rockets are launched to carry out scientific research in meteorology and upper-atmospheric processes, including atmospheric and meteorological experiments. [1][3][4]",
+      "cited": [
+        {
+          "title": "Rohini (rocket family)",
+          "heading": "Lead"
+        },
+        {
+          "title": "Vikram Sarabhai Space Centre",
+          "heading": "History"
+        },
+        {
+          "title": "Thumba Equatorial Rocket Launching Station",
+          "heading": "History"
+        }
+      ]
+    },
+    {
+      "question": "What launch cost per kilogram could the Next Generation Launch Vehicle offer if reusable?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.783,
+      "answer": "The reusable version of the Next Generation Launch Vehicle could launch payloads for about $1,900 per kilogram [1].",
+      "cited": [
+        {
+          "title": "Next Generation Launch Vehicle",
+          "heading": "Potential uses and concerns"
+        }
+      ]
+    },
+    {
+      "question": "Which rocket carried the Mars Orbiter Mission into space?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.723,
+      "answer": "The Mars Orbiter Mission was launched aboard a Polar Satellite Launch Vehicle (PSLV) rocket, specifically the PSLV-C25. [2]",
+      "cited": [
+        {
+          "title": "Mars Orbiter Mission",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "When did the Moon Impact Probe hit the lunar surface?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.802,
+      "answer": "The Moon Impact Probe struck the lunar surface on 14 November 2008 at 15:01 UTC[1][5]",
+      "cited": [
+        {
+          "title": "Chandrayaan-1",
+          "heading": "Lead"
+        },
+        {
+          "title": "Chandrayaan-1",
+          "heading": "Payload"
+        }
+      ]
+    },
+    {
+      "question": "Who was the ISRO chairman when Chandrayaan-3 landed?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.761,
+      "answer": "The ISRO chairman at the time Chandrayaan-3 landed was S. Somanath[5].",
+      "cited": [
+        {
+          "title": "Chandrayaan-3",
+          "heading": "Reactions"
+        }
+      ]
+    },
+    {
+      "question": "In which Indian state is the Sriharikota launch centre?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.754,
+      "answer": "Sriharikota launch centre is located in the state of Andhra Pradesh[1]",
+      "cited": [
+        {
+          "title": "Satish Dhawan Space Centre",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "Which chemical is used as the oxidiser in the Vikas engine?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.766,
+      "answer": "The Vikas engine uses nitrogen tetroxide (N₂O₄) as its oxidiser[1][2].",
+      "cited": [
+        {
+          "title": "Vikas (rocket engine)",
+          "heading": "Lead"
+        },
+        {
+          "title": "Vikas (rocket engine)",
+          "heading": "Technical details"
+        }
+      ]
+    },
+    {
+      "question": "Which launch vehicle uses the CE-20 engine?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.816,
+      "answer": "The CE-20 engine powers the cryogenic upper stage (C25) of India’s LVM3 launch vehicle[5].",
+      "cited": [
+        {
+          "title": "LVM3",
+          "heading": "Vehicle Description"
+        }
+      ]
+    },
+    {
+      "question": "How much payload can the SSLV put into low Earth orbit?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.813,
+      "answer": "The SSLV can deliver up to about 500 kg of payload to low-Earth orbit. [1][3]",
+      "cited": [
+        {
+          "title": "Small Satellite Launch Vehicle",
+          "heading": "Lead"
+        },
+        {
+          "title": "Small Satellite Launch Vehicle",
+          "heading": "Vehicle description"
+        }
+      ]
+    },
+    {
+      "question": "Which company handles the commercial business of ISRO?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.712,
+      "answer": "Antrix Corporation Limited is the state-owned company that handles ISRO’s commercial marketing and business activities[1][3].",
+      "cited": [
+        {
+          "title": "Antrix Corporation",
+          "heading": "Lead"
+        },
+        {
+          "title": "ISRO",
+          "heading": "Organisation structure and facilities"
+        }
+      ]
+    },
+    {
+      "question": "What was the name of the first private rocket launched by Skyroot Aerospace?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.831,
+      "answer": "The first private rocket launched by Skyroot Aerospace was the sub-orbital vehicle Vikram-S[1][2].",
+      "cited": [
+        {
+          "title": "Skyroot Aerospace",
+          "heading": "Lead"
+        },
+        {
+          "title": "Skyroot Aerospace",
+          "heading": "History"
+        }
+      ]
+    },
+    {
+      "question": "What is the launch vehicle of AgniKul Cosmos called?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.817,
+      "answer": "The launch vehicle of AgniKul Cosmos is called Agnibaan[1][3]",
+      "cited": [
+        {
+          "title": "AgniKul Cosmos",
+          "heading": "Lead"
+        },
+        {
+          "title": "AgniKul Cosmos",
+          "heading": "History"
+        }
+      ]
+    },
+    {
+      "question": "What kind of satellites does Pixxel build?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.819,
+      "answer": "Pixxel builds hyperspectral imaging satellites for Earth observation[2][4]",
+      "cited": [
+        {
+          "title": "Pixxel",
+          "heading": "Lead"
+        },
+        {
+          "title": "Pixxel",
+          "heading": "Technology and products"
+        }
+      ]
+    },
+    {
+      "question": "What kind of radar does NISAR use to observe the Earth?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.811,
+      "answer": "NISAR uses a dual-frequency synthetic-aperture radar that operates on both L-band and S-band microwave frequencies to observe the Earth [1][4]",
+      "cited": [
+        {
+          "title": "NISAR (satellite)",
+          "heading": "Lead"
+        },
+        {
+          "title": "ISRO",
+          "heading": "International cooperations"
+        }
+      ]
+    },
+    {
+      "question": "Which French space agency worked with ISRO on the SARAL satellite?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.751,
+      "answer": "The SARAL satellite was a joint mission of ISRO and the French space agency CNES[1][5].",
+      "cited": [
+        {
+          "title": "SARAL",
+          "heading": "Instruments"
+        },
+        {
+          "title": "SARAL",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "What does the GAGAN system improve?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.752,
+      "answer": "The GAGAN system improves the accuracy of GNSS-based navigation to about 3 m, enhancing pilots’ ability to fly safely in marginal weather and difficult approaches, and it increases overall flight safety, reduces congestion and improves air-traffic-management efficiency[2][4].",
+      "cited": [
+        {
+          "title": "GPS-aided GEO augmented navigation (GAGAN)",
+          "heading": "Lead"
+        },
+        {
+          "title": "GPS-aided GEO augmented navigation (GAGAN)",
+          "heading": "Developments"
+        }
+      ]
+    },
+    {
+      "question": "In which town is the main ISRO Master Control Facility located?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.808,
+      "answer": "The main ISRO Master Control Facility is located in the city of Hassan in Karnataka [1].",
+      "cited": [
+        {
+          "title": "Master Control Facility",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "In which city is the Space Applications Centre based?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.786,
+      "answer": "The Space Applications Centre is based in Ahmedabad[1].",
+      "cited": [
+        {
+          "title": "Space Applications Centre",
+          "heading": "Lead"
+        }
+      ]
+    },
+    {
+      "question": "Which launch vehicle project did A. P. J. Abdul Kalam lead at ISRO?",
+      "label": "answered_not_grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.715,
+      "answer": "A. P. J. Abdul Kalam was the director of ISRO’s Satellite Launch Vehicle programme in the late 1970s [2].",
+      "cited": [
+        {
+          "title": "Satish Dhawan",
+          "heading": "Leadership in space research"
+        }
+      ]
+    },
+    {
+      "question": "When was the Rohini RS-1 satellite launched?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.828,
+      "answer": "The Rohini RS-1 satellite was launched on 18 July 1980[1].",
+      "cited": [
+        {
+          "title": "Rohini (satellite)",
+          "heading": "Satellites in series"
+        }
+      ]
+    },
+    {
+      "question": "In which city is the Human Space Flight Centre?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.751,
+      "answer": "The Human Space Flight Centre is located in Bangalore[5].",
+      "cited": [
+        {
+          "title": "Human Space Flight Centre",
+          "heading": "Astronaut training"
+        }
+      ]
+    },
+    {
+      "question": "By which year is the Bharatiya Antariksh Station planned to be complete?",
+      "label": "grounded",
+      "refusal_reason": null,
+      "top_dense_score": 0.811,
+      "answer": "The Bharatiya Antariksh Station is planned to be completed by 2035[1][3]",
+      "cited": [
+        {
+          "title": "Bharatiya Antariksh Station",
+          "heading": "Lead"
+        },
+        {
+          "title": "Bharatiya Antariksh Station",
+          "heading": "History"
+        }
+      ]
+    }
+  ],
+  "unanswerable_questions": [
+    {
+      "question": "Who won the 2011 cricket world cup?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.568,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "What is the boiling point of water at sea level?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.641,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "How do I bake a chocolate cake?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.485,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "Who wrote the novel Pride and Prejudice?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.456,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "What is the capital of Australia?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.557,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "How many moons does Jupiter have?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.636,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "Who is the chief executive of SpaceX?",
+      "refused": true,
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.716,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "How tall is the Saturn V rocket?",
+      "refused": true,
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.717,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "What is the population of Bengaluru?",
+      "refused": true,
+      "refusal_reason": "weak_evidence",
+      "top_dense_score": 0.571,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "What is the ticket price for the Sriharikota launch viewing gallery?",
+      "refused": true,
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.686,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "Who built the Zarya module of the International Space Station?",
+      "refused": true,
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.654,
+      "answer": "I could not find this in the sources."
+    },
+    {
+      "question": "How many people live in Sriharikota?",
+      "refused": true,
+      "refusal_reason": "model_found_nothing",
+      "top_dense_score": 0.652,
+      "answer": "I could not find this in the sources."
+    }
+  ]
+}

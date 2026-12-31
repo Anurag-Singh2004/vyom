@@ -32,15 +32,25 @@ def make_refusal(question, reason, chunks, top_score, raw_answer):
     }
 
 
-def answer_question(engine, question):
+def get_passages(engine, question, method):
+    """Return the chunks the model will read, found with the chosen search method."""
+    if method == "hybrid":
+        return engine.search_hybrid(question, CHUNKS_FOR_ANSWER)
+    if method == "dense":
+        return engine.search_dense(question, CHUNKS_FOR_ANSWER)
+    raise ValueError("method must be 'hybrid' or 'dense'")
+
+
+def answer_question(engine, question, method="hybrid"):
     """Answer a question using only the retrieved chunks, or refuse.
 
+    The method decides which search finds the passages: "hybrid" or "dense".
     There are three reasons to refuse: the best chunk is too weakly related,
     the model says it found nothing, or the model answers without any valid citation.
     """
     # The dense score of the best chunk tells us how related the best evidence is
     top_score = engine.search_dense(question, 1)[0]["score"]
-    chunks = engine.search_hybrid(question, CHUNKS_FOR_ANSWER)
+    chunks = get_passages(engine, question, method)
 
     if top_score < MINIMUM_TOP_DENSE_SCORE:
         return make_refusal(question, "weak_evidence", chunks, top_score, None)
